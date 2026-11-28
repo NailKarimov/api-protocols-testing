@@ -1,0 +1,8 @@
+GetQuote  (4 ms)
+Call options: {"token":"***"}
+Request: {"pair":"GBPUSD","delay_ms":0}
+Status: OK OK
+Headers: {"content-type":"application/grpc+proto","date":"Sat, 28 Nov 2026 21:08:11 GMT"}
+Trailers: {}
+Messages (1):
+  {"quote":{"pair":"GBPUSD","bid":"1.26992","ask":"1.27017","seq":55,"time":{"seconds":1795900091,"nanos":663000000}}}
