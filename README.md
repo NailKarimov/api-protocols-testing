@@ -18,6 +18,8 @@ Click these links: opening an `.html` file in the file list shows its source cod
 Testing APIs beyond REST. One FX quotes service of our own serves the same live feed over **gRPC**,
 **WebSocket** and **Server-Sent Events**, so the tests can compare the three protocols on the same data.
 
+## At a glance
+
 |                        |                                                                                                                                                                                                                                    |
 | ---------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **System under test**  | own quotes service (`services/quotes`): a seeded random-walk feed; gRPC with all four call kinds, health and reflection; WebSocket `/ws` and SSE `/sse`                                                                            |
