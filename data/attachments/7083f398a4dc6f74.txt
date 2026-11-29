@@ -1,8 +1,0 @@
-ws://127.0.0.1:42089/ws  (Authorization: Bearer ***)
-21:08:14.888 open (subprotocol quotes.v1)
-21:08:14.888 → (binary 3 bytes)
-21:08:14.888 → {"type":"ping","id":1}
-21:08:14.888 ← {"type":"error","code":"binary_not_supported","message":"send JSON text frames"}
-21:08:14.888 ← {"type":"pong","id":1}
-21:08:15.069 ← ping
-21:08:15.072 close 1000 bye

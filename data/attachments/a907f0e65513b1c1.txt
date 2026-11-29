@@ -1,0 +1,13 @@
+ws://127.0.0.1:33529/ws  (Authorization: Bearer ***)
+03:04:19.050 open (subprotocol quotes.v1)
+03:04:19.050 → {oops
+03:04:19.050 → {oops
+03:04:19.050 → {oops
+03:04:19.050 → {oops
+03:04:19.050 → {oops
+03:04:19.050 ← {"type":"error","code":"bad_json","message":"the message is not JSON"}
+03:04:19.050 ← {"type":"error","code":"bad_json","message":"the message is not JSON"}
+03:04:19.051 ← {"type":"error","code":"bad_json","message":"the message is not JSON"}
+03:04:19.051 ← {"type":"error","code":"bad_json","message":"the message is not JSON"}
+03:04:19.051 ← {"type":"error","code":"bad_json","message":"the message is not JSON"}
+03:04:19.051 close 1008 too many bad messages
