@@ -1,5 +1,0 @@
-ws://127.0.0.1:37261/ws  (Authorization: Bearer ***)
-03:04:19.829 open (subprotocol quotes.v1)
-03:04:19.831 ← ping
-03:04:20.030 ← ping
-03:04:20.033 close 1000 bye
