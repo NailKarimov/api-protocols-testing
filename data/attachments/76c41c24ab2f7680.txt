@@ -1,8 +1,0 @@
-ws://127.0.0.1:43337/ws  (Authorization: Bearer ***)
-03:04:29.406 open (subprotocol quotes.v1)
-03:04:29.406 → {"type":"buy"}
-03:04:29.407 → {"type":"ping","id":1}
-03:04:29.407 ← {"type":"error","code":"unknown_type","message":"unknown message type \"buy\""}
-03:04:29.407 ← {"type":"pong","id":1}
-03:04:29.591 ← ping
-03:04:29.593 close 1000 bye
