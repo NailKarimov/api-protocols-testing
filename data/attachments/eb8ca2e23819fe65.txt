@@ -1,5 +1,0 @@
-http://127.0.0.1:41059/sse  (Authorization: Bearer ***)
-03:05:25.416 GET /sse?pairs=
-03:05:25.417 400 application/json
-03:05:25.417 {"code":"bad_pairs","message":"pairs must list 1 … 10 pairs"}
-03:05:25.418 (client closes the stream)
