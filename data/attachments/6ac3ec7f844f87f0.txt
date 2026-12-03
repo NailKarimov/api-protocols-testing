@@ -1,0 +1,5 @@
+http://127.0.0.1:43167/sse  (Authorization: Bearer ***)
+03:05:48.830 GET /sse?pairs=EURUSD,ABCDEF
+03:05:48.831 404 application/json
+03:05:48.831 {"code":"unknown_pair","message":"unknown pair ABCDEF"}
+03:05:48.832 (client closes the stream)

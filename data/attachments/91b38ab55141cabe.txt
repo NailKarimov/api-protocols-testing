@@ -1,0 +1,9 @@
+ws://127.0.0.1:34501/ws  (Authorization: Bearer ***)
+03:05:50.298 open (subprotocol quotes.v1)
+03:05:50.495 ← ping
+03:05:50.598 → {"type":"subscribe","pairs":["EURUSD"],"since":{"EURUSD":1}}
+03:05:50.598 ← {"type":"subscribed","pairs":["EURUSD"]}
+03:05:50.598 ← {"type":"reset","pair":"EURUSD"}
+03:05:50.598 ← {"type":"quote","pair":"EURUSD","bid":"1.08485","ask":"1.08509","seq":16,"time":"2026-12-03T03:05:50.591Z"}
+03:05:50.612 ← {"type":"quote","pair":"EURUSD","bid":"1.08486","ask":"1.08501","seq":17,"time":"2026-12-03T03:05:50.612Z"}
+03:05:50.613 close 1000 bye
