@@ -1,0 +1,3 @@
+ws://127.0.0.1:42845/ws  (Authorization: Bearer ***)
+03:04:31.501 error Server sent no subprotocol
+03:04:31.501 close 1006 
