@@ -1,0 +1,4 @@
+ws://127.0.0.1:40227/ws  (Authorization: Bearer ***)
+03:04:17.520 open (subprotocol quotes.v1)
+03:04:17.715 ← ping
+03:04:17.918 close 1006 
