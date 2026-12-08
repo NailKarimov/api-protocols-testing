@@ -1,0 +1,8 @@
+ws://127.0.0.1:33727/ws  (Authorization: Bearer ***)
+03:04:10.586 open (subprotocol quotes.v1)
+03:04:10.586 → {"type":"subscribe","pairs":["ABCDEF"]}
+03:04:10.586 → {"type":"ping","id":1}
+03:04:10.586 ← {"type":"error","code":"unknown_pair","message":"unknown pair ABCDEF"}
+03:04:10.586 ← {"type":"pong","id":1}
+03:04:10.777 ← ping
+03:04:10.778 close 1000 bye
