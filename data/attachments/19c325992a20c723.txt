@@ -1,8 +1,0 @@
-GetQuote  (2 ms)
-Call options: {"requestId":"req-42","token":"***"}
-Request: {"pair":"EURUSD","delay_ms":0}
-Status: OK OK
-Headers: {"content-type":"application/grpc+proto","x-request-id":"req-42","date":"Tue, 08 Dec 2026 03:04:08 GMT"}
-Trailers: {"x-request-id":"req-42"}
-Messages (1):
-  {"quote":{"pair":"EURUSD","bid":"1.08493","ask":"1.08508","seq":45,"time":{"seconds":1796699048,"nanos":52000000}}}

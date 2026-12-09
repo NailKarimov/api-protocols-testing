@@ -1,7 +1,0 @@
-http://127.0.0.1:43793/sse  (Authorization: Bearer ***)
-03:04:09.950 GET /sse?pairs=EURUSD
-03:04:09.956 200 text/event-stream; charset=utf-8
-03:04:09.956 event quote id=EURUSD=62 {"type":"quote","pair":"EURUSD","bid":"1.08497","ask":"1.08525","seq":62,"time":"2026-12-08T03:04:09.942Z"}
-03:04:09.959 (client closes the stream)
-03:04:09.961 stream ended
-03:04:10.064 (client closes the stream)
