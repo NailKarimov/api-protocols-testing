@@ -1,0 +1,5 @@
+http://127.0.0.1:42449/sse  (Authorization: Bearer ***)
+03:05:01.810 GET /sse?pairs=EURUSD
+03:05:01.812 406 application/json
+03:05:01.812 {"code":"not_acceptable","message":"this endpoint only serves text/event-stream"}
+03:05:01.813 (client closes the stream)

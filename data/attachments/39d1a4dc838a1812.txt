@@ -1,0 +1,49 @@
+http://127.0.0.1:42449/sse  (Authorization: Bearer ***)
+03:05:00.522 GET /sse?pairs=EURUSD
+03:05:00.533 200 text/event-stream; charset=utf-8
+03:05:00.536 event quote id=EURUSD=2 {"type":"quote","pair":"EURUSD","bid":"1.08487","ask":"1.08500","seq":2,"time":"2026-12-12T03:05:00.518Z"}
+03:05:00.539 event quote id=EURUSD=3 {"type":"quote","pair":"EURUSD","bid":"1.08476","ask":"1.08504","seq":3,"time":"2026-12-12T03:05:00.539Z"}
+03:05:00.559 event quote id=EURUSD=4 {"type":"quote","pair":"EURUSD","bid":"1.08480","ask":"1.08503","seq":4,"time":"2026-12-12T03:05:00.558Z"}
+03:05:00.580 event quote id=EURUSD=5 {"type":"quote","pair":"EURUSD","bid":"1.08485","ask":"1.08495","seq":5,"time":"2026-12-12T03:05:00.579Z"}
+03:05:00.601 event quote id=EURUSD=6 {"type":"quote","pair":"EURUSD","bid":"1.08480","ask":"1.08497","seq":6,"time":"2026-12-12T03:05:00.600Z"}
+03:05:00.620 event quote id=EURUSD=7 {"type":"quote","pair":"EURUSD","bid":"1.08476","ask":"1.08505","seq":7,"time":"2026-12-12T03:05:00.619Z"}
+03:05:00.641 event quote id=EURUSD=8 {"type":"quote","pair":"EURUSD","bid":"1.08482","ask":"1.08509","seq":8,"time":"2026-12-12T03:05:00.640Z"}
+03:05:00.661 event quote id=EURUSD=9 {"type":"quote","pair":"EURUSD","bid":"1.08487","ask":"1.08508","seq":9,"time":"2026-12-12T03:05:00.660Z"}
+03:05:00.682 event quote id=EURUSD=10 {"type":"quote","pair":"EURUSD","bid":"1.08488","ask":"1.08502","seq":10,"time":"2026-12-12T03:05:00.681Z"}
+03:05:00.701 event quote id=EURUSD=11 {"type":"quote","pair":"EURUSD","bid":"1.08482","ask":"1.08512","seq":11,"time":"2026-12-12T03:05:00.700Z"}
+03:05:00.721 event quote id=EURUSD=12 {"type":"quote","pair":"EURUSD","bid":"1.08487","ask":"1.08508","seq":12,"time":"2026-12-12T03:05:00.721Z"}
+03:05:00.730 comment : ping
+03:05:00.741 event quote id=EURUSD=13 {"type":"quote","pair":"EURUSD","bid":"1.08486","ask":"1.08511","seq":13,"time":"2026-12-12T03:05:00.740Z"}
+03:05:00.762 event quote id=EURUSD=14 {"type":"quote","pair":"EURUSD","bid":"1.08488","ask":"1.08509","seq":14,"time":"2026-12-12T03:05:00.761Z"}
+03:05:00.783 event quote id=EURUSD=15 {"type":"quote","pair":"EURUSD","bid":"1.08480","ask":"1.08508","seq":15,"time":"2026-12-12T03:05:00.782Z"}
+03:05:00.802 event quote id=EURUSD=16 {"type":"quote","pair":"EURUSD","bid":"1.08485","ask":"1.08509","seq":16,"time":"2026-12-12T03:05:00.801Z"}
+03:05:00.822 event quote id=EURUSD=17 {"type":"quote","pair":"EURUSD","bid":"1.08486","ask":"1.08501","seq":17,"time":"2026-12-12T03:05:00.821Z"}
+03:05:00.843 event quote id=EURUSD=18 {"type":"quote","pair":"EURUSD","bid":"1.08480","ask":"1.08507","seq":18,"time":"2026-12-12T03:05:00.842Z"}
+03:05:00.864 event quote id=EURUSD=19 {"type":"quote","pair":"EURUSD","bid":"1.08479","ask":"1.08509","seq":19,"time":"2026-12-12T03:05:00.863Z"}
+03:05:00.884 event quote id=EURUSD=20 {"type":"quote","pair":"EURUSD","bid":"1.08487","ask":"1.08505","seq":20,"time":"2026-12-12T03:05:00.883Z"}
+03:05:00.904 event quote id=EURUSD=21 {"type":"quote","pair":"EURUSD","bid":"1.08487","ask":"1.08502","seq":21,"time":"2026-12-12T03:05:00.903Z"}
+03:05:00.924 event quote id=EURUSD=22 {"type":"quote","pair":"EURUSD","bid":"1.08482","ask":"1.08503","seq":22,"time":"2026-12-12T03:05:00.924Z"}
+03:05:00.929 comment : ping
+03:05:00.943 event quote id=EURUSD=23 {"type":"quote","pair":"EURUSD","bid":"1.08485","ask":"1.08505","seq":23,"time":"2026-12-12T03:05:00.943Z"}
+03:05:00.964 event quote id=EURUSD=24 {"type":"quote","pair":"EURUSD","bid":"1.08483","ask":"1.08499","seq":24,"time":"2026-12-12T03:05:00.964Z"}
+03:05:00.985 event quote id=EURUSD=25 {"type":"quote","pair":"EURUSD","bid":"1.08483","ask":"1.08507","seq":25,"time":"2026-12-12T03:05:00.984Z"}
+03:05:01.005 event quote id=EURUSD=26 {"type":"quote","pair":"EURUSD","bid":"1.08486","ask":"1.08497","seq":26,"time":"2026-12-12T03:05:01.005Z"}
+03:05:01.025 event quote id=EURUSD=27 {"type":"quote","pair":"EURUSD","bid":"1.08491","ask":"1.08502","seq":27,"time":"2026-12-12T03:05:01.025Z"}
+03:05:01.046 event quote id=EURUSD=28 {"type":"quote","pair":"EURUSD","bid":"1.08485","ask":"1.08506","seq":28,"time":"2026-12-12T03:05:01.046Z"}
+03:05:01.066 event quote id=EURUSD=29 {"type":"quote","pair":"EURUSD","bid":"1.08492","ask":"1.08507","seq":29,"time":"2026-12-12T03:05:01.066Z"}
+03:05:01.087 event quote id=EURUSD=30 {"type":"quote","pair":"EURUSD","bid":"1.08494","ask":"1.08505","seq":30,"time":"2026-12-12T03:05:01.086Z"}
+03:05:01.107 event quote id=EURUSD=31 {"type":"quote","pair":"EURUSD","bid":"1.08498","ask":"1.08508","seq":31,"time":"2026-12-12T03:05:01.106Z"}
+03:05:01.127 event quote id=EURUSD=32 {"type":"quote","pair":"EURUSD","bid":"1.08488","ask":"1.08510","seq":32,"time":"2026-12-12T03:05:01.126Z"}
+03:05:01.131 comment : ping
+03:05:01.147 event quote id=EURUSD=33 {"type":"quote","pair":"EURUSD","bid":"1.08489","ask":"1.08504","seq":33,"time":"2026-12-12T03:05:01.146Z"}
+03:05:01.168 event quote id=EURUSD=34 {"type":"quote","pair":"EURUSD","bid":"1.08486","ask":"1.08510","seq":34,"time":"2026-12-12T03:05:01.167Z"}
+03:05:01.189 event quote id=EURUSD=35 {"type":"quote","pair":"EURUSD","bid":"1.08485","ask":"1.08509","seq":35,"time":"2026-12-12T03:05:01.188Z"}
+03:05:01.208 event quote id=EURUSD=36 {"type":"quote","pair":"EURUSD","bid":"1.08486","ask":"1.08509","seq":36,"time":"2026-12-12T03:05:01.208Z"}
+03:05:01.229 event quote id=EURUSD=37 {"type":"quote","pair":"EURUSD","bid":"1.08497","ask":"1.08508","seq":37,"time":"2026-12-12T03:05:01.229Z"}
+03:05:01.250 event quote id=EURUSD=38 {"type":"quote","pair":"EURUSD","bid":"1.08500","ask":"1.08513","seq":38,"time":"2026-12-12T03:05:01.250Z"}
+03:05:01.271 event quote id=EURUSD=39 {"type":"quote","pair":"EURUSD","bid":"1.08500","ask":"1.08516","seq":39,"time":"2026-12-12T03:05:01.271Z"}
+03:05:01.291 event quote id=EURUSD=40 {"type":"quote","pair":"EURUSD","bid":"1.08494","ask":"1.08515","seq":40,"time":"2026-12-12T03:05:01.290Z"}
+03:05:01.311 event quote id=EURUSD=41 {"type":"quote","pair":"EURUSD","bid":"1.08494","ask":"1.08516","seq":41,"time":"2026-12-12T03:05:01.310Z"}
+03:05:01.332 comment : ping
+03:05:01.332 event quote id=EURUSD=42 {"type":"quote","pair":"EURUSD","bid":"1.08495","ask":"1.08510","seq":42,"time":"2026-12-12T03:05:01.332Z"}
+03:05:01.369 (client closes the stream)
