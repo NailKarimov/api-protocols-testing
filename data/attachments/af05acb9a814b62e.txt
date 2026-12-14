@@ -1,0 +1,22 @@
+Subscribe  (302 ms)
+Call options: {"deadlineMs":300,"token":"***"}
+Request: {"pairs":["USDCHF"],"max_updates":0}
+Status: DEADLINE_EXCEEDED Deadline exceeded after 0.301s,name resolution: 0.004s,metadata filters: 0.001s,LB pick: 0.001s,remote_addr=127.0.0.1:35777
+Headers: {"content-type":"application/grpc+proto","date":"Mon, 14 Dec 2026 03:05:03 GMT"}
+Trailers: {}
+Messages (15):
+  {"pair":"USDCHF","bid":"0.88108","ask":"0.88118","seq":28,"time":{"seconds":1797217503,"nanos":952000000}}
+  {"pair":"USDCHF","bid":"0.88094","ask":"0.88124","seq":29,"time":{"seconds":1797217503,"nanos":972000000}}
+  {"pair":"USDCHF","bid":"0.88105","ask":"0.88118","seq":30,"time":{"seconds":1797217503,"nanos":992000000}}
+  {"pair":"USDCHF","bid":"0.88100","ask":"0.88124","seq":31,"time":{"seconds":1797217504,"nanos":13000000}}
+  {"pair":"USDCHF","bid":"0.88106","ask":"0.88117","seq":32,"time":{"seconds":1797217504,"nanos":32000000}}
+  {"pair":"USDCHF","bid":"0.88102","ask":"0.88126","seq":33,"time":{"seconds":1797217504,"nanos":53000000}}
+  {"pair":"USDCHF","bid":"0.88101","ask":"0.88121","seq":34,"time":{"seconds":1797217504,"nanos":73000000}}
+  {"pair":"USDCHF","bid":"0.88097","ask":"0.88124","seq":35,"time":{"seconds":1797217504,"nanos":93000000}}
+  {"pair":"USDCHF","bid":"0.88102","ask":"0.88122","seq":36,"time":{"seconds":1797217504,"nanos":114000000}}
+  {"pair":"USDCHF","bid":"0.88096","ask":"0.88123","seq":37,"time":{"seconds":1797217504,"nanos":135000000}}
+  {"pair":"USDCHF","bid":"0.88105","ask":"0.88119","seq":38,"time":{"seconds":1797217504,"nanos":154000000}}
+  {"pair":"USDCHF","bid":"0.88106","ask":"0.88122","seq":39,"time":{"seconds":1797217504,"nanos":175000000}}
+  {"pair":"USDCHF","bid":"0.88102","ask":"0.88128","seq":40,"time":{"seconds":1797217504,"nanos":195000000}}
+  {"pair":"USDCHF","bid":"0.88105","ask":"0.88133","seq":41,"time":{"seconds":1797217504,"nanos":214000000}}
+  {"pair":"USDCHF","bid":"0.88111","ask":"0.88131","seq":42,"time":{"seconds":1797217504,"nanos":234000000}}

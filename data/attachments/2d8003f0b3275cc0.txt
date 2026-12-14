@@ -1,8 +1,0 @@
-ws://127.0.0.1:42533/ws  (Authorization: Bearer ***)
-03:04:44.759 open (subprotocol quotes.v1)
-03:04:44.759 → {oops
-03:04:44.759 → {"type":"ping","id":1}
-03:04:44.759 ← {"type":"error","code":"bad_json","message":"the message is not JSON"}
-03:04:44.759 ← {"type":"pong","id":1}
-03:04:44.761 ← ping
-03:04:44.762 close 1000 bye
