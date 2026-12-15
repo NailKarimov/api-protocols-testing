@@ -1,0 +1,5 @@
+http://127.0.0.1:39879/sse  (Authorization: Bearer ***)
+03:04:49.781 GET /sse?pairs=EURUSD
+03:04:49.782 401 application/json
+03:04:49.783 {"code":"unauthorized","message":"a Bearer token is required"}
+03:04:49.784 (client closes the stream)
