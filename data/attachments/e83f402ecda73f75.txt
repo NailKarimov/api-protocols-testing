@@ -1,0 +1,6 @@
+http://127.0.0.1:46283/sse  (Authorization: Bearer ***)
+03:03:56.053 GET /sse?pairs=EURUSD
+03:03:56.057 200 text/event-stream; charset=utf-8
+03:03:56.060 (client closes the stream)
+03:03:56.061 stream ended
+03:03:56.166 (client closes the stream)

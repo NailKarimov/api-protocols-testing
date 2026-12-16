@@ -1,3 +1,0 @@
-ws://127.0.0.1:39879/ws  (Authorization: Bearer ***)
-03:04:50.110 open (subprotocol none)
-03:04:50.111 close 1002 subprotocol quotes.v1 required

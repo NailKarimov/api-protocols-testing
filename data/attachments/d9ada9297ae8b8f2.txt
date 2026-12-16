@@ -1,0 +1,16 @@
+http://127.0.0.1:46283/sse  (Authorization: Bearer ***)
+03:03:55.104 GET /sse?pairs=EURUSD,USDJPY
+03:03:55.106 200 text/event-stream; charset=utf-8
+03:03:55.106 event quote id=EURUSD=18,USDJPY=0 {"type":"quote","pair":"EURUSD","bid":"1.08480","ask":"1.08507","seq":18,"time":"2026-12-16T03:03:55.105Z"}
+03:03:55.106 event quote id=EURUSD=18,USDJPY=18 {"type":"quote","pair":"USDJPY","bid":"151.169","ask":"151.197","seq":18,"time":"2026-12-16T03:03:55.105Z"}
+03:03:55.126 event quote id=EURUSD=19,USDJPY=18 {"type":"quote","pair":"EURUSD","bid":"1.08479","ask":"1.08509","seq":19,"time":"2026-12-16T03:03:55.126Z"}
+03:03:55.126 event quote id=EURUSD=19,USDJPY=19 {"type":"quote","pair":"USDJPY","bid":"151.179","ask":"151.192","seq":19,"time":"2026-12-16T03:03:55.126Z"}
+03:03:55.147 event quote id=EURUSD=20,USDJPY=19 {"type":"quote","pair":"EURUSD","bid":"1.08487","ask":"1.08505","seq":20,"time":"2026-12-16T03:03:55.146Z"}
+03:03:55.147 event quote id=EURUSD=20,USDJPY=20 {"type":"quote","pair":"USDJPY","bid":"151.172","ask":"151.202","seq":20,"time":"2026-12-16T03:03:55.146Z"}
+03:03:55.167 event quote id=EURUSD=21,USDJPY=20 {"type":"quote","pair":"EURUSD","bid":"1.08487","ask":"1.08502","seq":21,"time":"2026-12-16T03:03:55.167Z"}
+03:03:55.167 event quote id=EURUSD=21,USDJPY=21 {"type":"quote","pair":"USDJPY","bid":"151.169","ask":"151.199","seq":21,"time":"2026-12-16T03:03:55.167Z"}
+03:03:55.188 event quote id=EURUSD=22,USDJPY=21 {"type":"quote","pair":"EURUSD","bid":"1.08482","ask":"1.08503","seq":22,"time":"2026-12-16T03:03:55.187Z"}
+03:03:55.188 event quote id=EURUSD=22,USDJPY=22 {"type":"quote","pair":"USDJPY","bid":"151.178","ask":"151.193","seq":22,"time":"2026-12-16T03:03:55.187Z"}
+03:03:55.188 (client closes the stream)
+03:03:55.190 stream ended
+03:03:55.190 (client closes the stream)
