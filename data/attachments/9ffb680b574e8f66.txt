@@ -1,0 +1,6 @@
+ws://127.0.0.1:46139/ws  (Authorization: Bearer ***)
+03:04:01.685 open (subprotocol quotes.v1)
+03:04:01.685 → {"type":"ping","id":7}
+03:04:01.686 ← {"type":"pong","id":7}
+03:04:01.798 ← ping
+03:04:01.800 close 1000 bye
