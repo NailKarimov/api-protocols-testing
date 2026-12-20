@@ -1,0 +1,8 @@
+ws://127.0.0.1:41915/ws  (Authorization: Bearer ***)
+03:04:09.812 open (subprotocol quotes.v1)
+03:04:09.812 → {"type":"subscribe","pairs":["EURUSD","EURUSD","EURUSD","EURUSD","EURUSD","EURUSD","EURUSD","EURUSD","EURUSD","EURUSD","EURUSD"]}
+03:04:09.812 → {"type":"ping","id":1}
+03:04:09.812 ← {"type":"error","code":"bad_pairs","message":"pairs must list 1 … 10 pairs"}
+03:04:09.812 ← {"type":"pong","id":1}
+03:04:10.001 ← ping
+03:04:10.003 close 1000 bye

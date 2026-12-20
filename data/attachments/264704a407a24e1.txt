@@ -1,0 +1,2 @@
+ws://127.0.0.1:41957/ws  (Authorization: Bearer ***)
+03:04:09.386 handshake refused: HTTP 401

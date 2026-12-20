@@ -1,8 +1,0 @@
-GetQuote  (6 ms)
-Call options: {"token":"***"}
-Request: {"pair":"EURUSD","delay_ms":0}
-Status: OK OK
-Headers: {"content-type":"application/grpc+proto","date":"Sat, 19 Dec 2026 03:03:49 GMT"}
-Trailers: {}
-Messages (1):
-  {"quote":{"pair":"EURUSD","bid":"1.08493","ask":"1.08508","seq":45,"time":{"seconds":1797649429,"nanos":246000000}}}

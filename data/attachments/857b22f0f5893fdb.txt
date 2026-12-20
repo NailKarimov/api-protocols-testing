@@ -1,0 +1,22 @@
+Subscribe  (286 ms)
+Call options: {"token":"***"}
+Request: {"pairs":["EURGBP"],"max_updates":15}
+Status: OK OK
+Headers: {"content-type":"application/grpc+proto","date":"Sun, 20 Dec 2026 03:04:05 GMT"}
+Trailers: {}
+Messages (15):
+  {"pair":"EURGBP","bid":"0.85395","ask":"0.85422","seq":12,"time":{"seconds":1797735845,"nanos":558000000}}
+  {"pair":"EURGBP","bid":"0.85394","ask":"0.85416","seq":13,"time":{"seconds":1797735845,"nanos":578000000}}
+  {"pair":"EURGBP","bid":"0.85394","ask":"0.85414","seq":14,"time":{"seconds":1797735845,"nanos":599000000}}
+  {"pair":"EURGBP","bid":"0.85392","ask":"0.85410","seq":15,"time":{"seconds":1797735845,"nanos":618000000}}
+  {"pair":"EURGBP","bid":"0.85395","ask":"0.85413","seq":16,"time":{"seconds":1797735845,"nanos":638000000}}
+  {"pair":"EURGBP","bid":"0.85398","ask":"0.85417","seq":17,"time":{"seconds":1797735845,"nanos":658000000}}
+  {"pair":"EURGBP","bid":"0.85399","ask":"0.85418","seq":18,"time":{"seconds":1797735845,"nanos":678000000}}
+  {"pair":"EURGBP","bid":"0.85395","ask":"0.85419","seq":19,"time":{"seconds":1797735845,"nanos":698000000}}
+  {"pair":"EURGBP","bid":"0.85398","ask":"0.85414","seq":20,"time":{"seconds":1797735845,"nanos":718000000}}
+  {"pair":"EURGBP","bid":"0.85397","ask":"0.85423","seq":21,"time":{"seconds":1797735845,"nanos":738000000}}
+  {"pair":"EURGBP","bid":"0.85402","ask":"0.85425","seq":22,"time":{"seconds":1797735845,"nanos":758000000}}
+  {"pair":"EURGBP","bid":"0.85403","ask":"0.85424","seq":23,"time":{"seconds":1797735845,"nanos":778000000}}
+  {"pair":"EURGBP","bid":"0.85403","ask":"0.85431","seq":24,"time":{"seconds":1797735845,"nanos":798000000}}
+  {"pair":"EURGBP","bid":"0.85406","ask":"0.85436","seq":25,"time":{"seconds":1797735845,"nanos":819000000}}
+  {"pair":"EURGBP","bid":"0.85415","ask":"0.85430","seq":26,"time":{"seconds":1797735845,"nanos":839000000}}

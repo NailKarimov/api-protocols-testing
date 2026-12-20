@@ -1,0 +1,3 @@
+ws://127.0.0.1:34419/ws  (Authorization: Bearer ***)
+03:04:10.830 open (subprotocol quotes.v1)
+03:04:10.831 close 1001 server shutting down
