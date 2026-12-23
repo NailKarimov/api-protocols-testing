@@ -1,5 +1,0 @@
-http://127.0.0.1:32773/sse  (Authorization: Bearer ***)
-03:03:42.784 GET /sse?pairs=EURUSD  Last-Event-ID: yesterday
-03:03:42.786 400 application/json
-03:03:42.787 {"code":"bad_cursor","message":"Last-Event-ID is not a cursor of this stream"}
-03:03:42.788 (client closes the stream)

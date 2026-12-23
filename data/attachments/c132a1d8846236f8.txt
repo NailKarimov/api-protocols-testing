@@ -1,0 +1,12 @@
+http://127.0.0.1:41601/sse  (Authorization: Bearer ***)
+03:03:55.948 GET /sse?pairs=EURUSD,GBPUSD
+03:03:55.950 200 text/event-stream; charset=utf-8
+03:03:55.950 event quote id=EURUSD=22,GBPUSD=0 {"type":"quote","pair":"EURUSD","bid":"1.08482","ask":"1.08503","seq":22,"time":"2026-12-23T03:03:55.949Z"}
+03:03:55.950 event quote id=EURUSD=22,GBPUSD=22 {"type":"quote","pair":"GBPUSD","bid":"1.26992","ask":"1.27016","seq":22,"time":"2026-12-23T03:03:55.949Z"}
+03:03:55.969 event quote id=EURUSD=23,GBPUSD=22 {"type":"quote","pair":"EURUSD","bid":"1.08485","ask":"1.08505","seq":23,"time":"2026-12-23T03:03:55.969Z"}
+03:03:55.969 event quote id=EURUSD=23,GBPUSD=23 {"type":"quote","pair":"GBPUSD","bid":"1.26988","ask":"1.27013","seq":23,"time":"2026-12-23T03:03:55.969Z"}
+03:03:55.990 event quote id=EURUSD=24,GBPUSD=23 {"type":"quote","pair":"EURUSD","bid":"1.08483","ask":"1.08499","seq":24,"time":"2026-12-23T03:03:55.989Z"}
+03:03:55.990 event quote id=EURUSD=24,GBPUSD=24 {"type":"quote","pair":"GBPUSD","bid":"1.26991","ask":"1.27009","seq":24,"time":"2026-12-23T03:03:55.989Z"}
+03:03:55.990 (client closes the stream)
+03:03:55.990 stream ended
+03:03:56.296 (client closes the stream)

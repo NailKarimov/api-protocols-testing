@@ -1,0 +1,12 @@
+ws://127.0.0.1:41601/ws  (Authorization: Bearer ***)
+03:03:57.775 open (subprotocol quotes.v1)
+03:03:57.775 → {"type":"subscribe","pairs":["EURUSD"]}
+03:03:57.776 ← {"type":"subscribed","pairs":["EURUSD"]}
+03:03:57.776 ← {"type":"quote","pair":"EURUSD","bid":"1.08534","ask":"1.08557","seq":109,"time":"2026-12-23T03:03:57.766Z"}
+03:03:57.786 ← {"type":"quote","pair":"EURUSD","bid":"1.08535","ask":"1.08557","seq":110,"time":"2026-12-23T03:03:57.786Z"}
+03:03:57.806 ← {"type":"quote","pair":"EURUSD","bid":"1.08541","ask":"1.08553","seq":111,"time":"2026-12-23T03:03:57.806Z"}
+03:03:57.826 ← {"type":"quote","pair":"EURUSD","bid":"1.08538","ask":"1.08558","seq":112,"time":"2026-12-23T03:03:57.826Z"}
+03:03:57.847 ← {"type":"quote","pair":"EURUSD","bid":"1.08540","ask":"1.08560","seq":113,"time":"2026-12-23T03:03:57.847Z"}
+03:03:57.867 ← {"type":"quote","pair":"EURUSD","bid":"1.08536","ask":"1.08556","seq":114,"time":"2026-12-23T03:03:57.867Z"}
+03:03:57.867 (drop: socket destroyed without a close frame)
+03:03:57.867 close 1006 
